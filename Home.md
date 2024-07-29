@@ -14,8 +14,10 @@ This is a simple project to receive a simple UART command with 6 bytes. The FW w
 
 ### Prepping the NUCLEO_L432KC
 * We need to connect the I2C1/I2C3 SCL and SDA to each other. 
+* Connect PA9 to PA7 (I2C1) and PA10 to PB4 (I2C3).
 
-[image here]
+![Nucleo-L432KC](https://github.com/user-attachments/assets/c640bec5-9687-476c-802a-8c222ef4b93c)
+
 
 ### Starting a new project
 * Start STM32CubeIDE and create a new Board Project
