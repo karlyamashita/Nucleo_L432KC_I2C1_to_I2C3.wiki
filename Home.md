@@ -1,6 +1,6 @@
 Welcome to the Nucleo_L432KC_I2C1_to_I2C3 wiki!
 
-Note: While this project is using internal pullups on the I2C bus, it is vital that you use external pullup resistors on the actual product(s).
+**Note:** While this project is using internal pullups on the I2C bus, it is vital that you use **external pullup resistors** on the actual product(s).
 
 This is a simple project to receive a simple UART command with 6 bytes. The FW will parse the UART data and have the Master I2C send the 6 bytes in interrupt mode. The Slave is set to receive the 6 bytes in interrupt mode. In the Slave callback, a flag is set to indicate a new packet has been received. In polling we can check for this flag. We can then take the data that the I2C Slave received and send it over the UART VCP port as a reply to the original UART command.
 
